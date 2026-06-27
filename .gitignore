@@ -1,19 +1,37 @@
+# Dependency Directories (recursively ignored)
 node_modules/
+**/node_modules/
+
+# Compilation and Bundler Outputs
 dist/
 build/
+**/dist/
+**/build/
+
+# Local Environment Variables & Credentials (Never commit to Git)
 .env
 .env.local
 .env.production
 .env.development
-.eslintcache
-*.log
-.DS_Store
+.env.test
+*.env
+**/.env
+**/.env.*
+**/*.env
+
+# Prisma Generated Outputs
 .prisma/client/
-CVS
-.svn
-.git
-.idea
-.vscode
-apps/client/dist
-apps/server/dist
+**/prisma/migrations/dev.db*
+
+# Local Media Uploads & Temp Files
 uploads/
+**/uploads/
+temp/
+**/temp/
+*.log
+
+# Editor Settings & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
