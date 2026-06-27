@@ -1,0 +1,33 @@
+# DevConnect Checklist
+
+- `[x]` Monorepo Configuration
+  - `[x]` Create root `package.json` with workspace config
+  - `[x]` Set up root `.gitignore`
+- `[x]` Shared Types Package (`packages/types`)
+  - `[x]` Create `packages/types/package.json`
+  - `[x]` Create `packages/types/tsconfig.json`
+  - `[x]` Create files for user, project, blog, connection, and notification types
+  - `[x]` Create index barrel export file
+  - `[x]` Build/Compile packages/types
+- `[x]` Backend Setup (`apps/server`)
+  - `[x]` Create `apps/server/package.json` and `tsconfig.json`
+  - `[x]` Create Prisma schema and generate client
+  - `[x]` Set up database client utility, config files
+  - `[x]` Create response/error helpers (`ApiResponse`, `ApiError`)
+  - `[x]` Set up middlewares (auth, upload, error, validation)
+  - `[x]` Implement Auth module (routes, controller, service, schema)
+  - `[x]` Implement Connections module
+  - `[x]` Implement Users, Projects, Blogs modules
+  - `[x]` Implement Socket.io configuration and notifications
+  - `[x]` Initialize Express server startup files
+- `[x]` Frontend Setup (`apps/client`)
+  - `[x]` Set up Vite, Tailwind CSS configurations
+  - `[x]` Define CSS design system variables & utility tokens
+  - `[x]` Build UI primitives (`Button`, `Input`, `Badge`, `Avatar`, `Spinner`)
+  - `[x]` Create Zustand auth store and API Axios client
+  - `[x]` Configure routing and ProtectedRoute layout
+  - `[x]` Build main pages (Login/Register, Dashboard, Profile, Discovery, Connections, Blogs)
+  - `[x]` Build notification toaster/toast stack component
+- `[x]` End-to-End Verification
+  - `[x]` Run build checks & type checks
+  - `[x]` Verify database operations & real-time events
