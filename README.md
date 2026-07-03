@@ -183,23 +183,23 @@ All websocket connections join a secure room matching their authentication id: `
 
 ## 🗒️ Internship Dev Journal (15-Day Production Sprint)
 
-### Day 1–2: Monorepo & Schema Architecture
+## Day 1–2: Monorepo & Schema Architecture
 *   *Milestone*: Configured workspace folders, dependencies, TypeScript outputs, and the PostgreSQL schema.
 *   *Challenge*: Creating database relations for connections. Self-referential relations (`requester` and `addressee`) on `Connection` model required naming conventions in Prisma to compile cleanly.
 
-### Day 3–5: Auth Pipeline & Zod Handshake
+## Day 3–5: Auth Pipeline & Zod Handshake
 *   *Milestone*: Standardized JWT cookie sessions, validation middleware, and split-screen Login/Register pages.
 *   *Lesson*: Created username check debouncing (500ms). Discovered that if the database server is unreachable during registration, the input validator would print "Username taken". Added explicit catching to show a detailed "DB Offline" status instead of blocking users.
 
-### Day 6–9: Profiles CRUD & Fallback Storage
+## Day 6–9: Profiles CRUD & Fallback Storage
 *   *Milestone*: Implemented editable profiles, project showcase additions, deletions, and markdown blog systems.
 *   *Decision*: Cloudinary avatar uploading requires active keys. Built a local disk storage upload service that automatically hosts files statically on port 3001 if Cloudinary variables are missing in `.env`.
 
-### Day 10–12: Network Connections & Socket Events
+## Day 10–12: Network Connections & Socket Events
 *   *Milestone*: Enabled connection invitations, skill endorsements, and Socket.io room joins.
 *   *Detail*: Skill endorsements require a triple unique constraint in Prisma (`endorserId_endorsedId_skill`) to prevent duplicate endorsements.
 
-### Day 13–15: Refinement & UX Handcrafting
+## Day 13–15: Refinement & UX Handcrafting
 *   *Milestone*: Added the custom monospaced IDE layout, VSC-style Sidebar directories (`dashboard.tsx`, `blog.md`), and compilation validation.
 *   *Verification*: Checked and fixed all typescript variables, resolving unused parameter flags. Verified `npm run typecheck` passes with zero errors.
 
@@ -207,14 +207,14 @@ All websocket connections join a secure room matching their authentication id: `
 
 ## 🚀 Running the Project
 
-### 1. Configuration
+## 1. Configuration
 Write database credentials to `apps/server/.env`:
 ```env
 DATABASE_URL="your-postgresql-url"
 JWT_SECRET="secure-key-string"
 ```
 
-### 2. Installations & Tables Creation
+## 2. Installations & Tables Creation
 Run the commands inside the main directory:
 ```bash
 # Install dependencies
@@ -228,7 +228,7 @@ npx prisma generate --schema=apps/server/prisma/schema.prisma
 cd apps/server && npx prisma db push && cd ../..
 ```
 
-### 3. Start Servers
+## 3. Start Servers
 Launch the dev environment:
 ```bash
 npm run dev
